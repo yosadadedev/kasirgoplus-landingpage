@@ -59,6 +59,10 @@ export const metadata: Metadata = {
   creator: "Yosada Labs",
   publisher: "Yosada Labs",
   category: "business",
+  // Verifikasi kepemilikan situs di Builders Harbour — jangan dihapus
+  other: {
+    "buildersharbour-verification": "bh-7b1dfacf19a8c3ba0ef1f7f31e1f0409",
+  },
   icons: {
     icon: "/favicon.svg",
   },
